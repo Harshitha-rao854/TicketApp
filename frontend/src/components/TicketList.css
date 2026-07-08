@@ -1,0 +1,24 @@
+table{
+    border: 2px solid black;
+    padding: 10px;
+    margin:auto;
+    background-color: rgb(241, 232, 216);
+    border-radius: 12px;
+    
+}
+input,textarea{
+    outline: none;
+}
+button{
+    border-radius: 6px;
+    background-color: black;
+    color: white;
+    padding: 3px 10px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 20px;
+    border: 2px solid white;
+}
+td{
+    font-weight: 600;
+}
